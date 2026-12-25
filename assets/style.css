@@ -61,6 +61,11 @@ h1 { font-size: clamp(23px, 3vw, 35px); line-height: 1.35; text-wrap: balance; }
   @keyframes cursor { 50% { opacity: 0; } }
 }
 
+/* 136 x 82 characters, drawn from the profile picture */
+.wizard { font-size: 5.6px; line-height: 1; font-weight: 700; font-family: "JetBrains Mono", monospace; color: var(--text); user-select: none; }
+.wizard b, .wizard i { font: inherit; color: var(--magic); }
+.wizard i { color: var(--glow); }
+
 /* Buttons */
 .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
 .button { padding: 8px 20px; border: 1px solid var(--quiet); border-radius: 4px; color: var(--strong); font-weight: 500; text-decoration: none; }
