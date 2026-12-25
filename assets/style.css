@@ -43,6 +43,7 @@ h1, h2, h3 { color: var(--strong); font-weight: 700; }
 .top nav { display: flex; gap: 28px; }
 .top nav a:hover { text-decoration: underline; }
 .brand { display: flex; align-items: center; gap: 10px; margin-right: auto; }
+.brand svg { width: 28px; height: 28px; fill: var(--magic); }
 
 /* Intro */
 .intro { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 32px; padding-top: 56px; }
