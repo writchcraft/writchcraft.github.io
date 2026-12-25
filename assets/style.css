@@ -93,3 +93,20 @@ h2::before { content: "# "; color: var(--magic); font-weight: 400; }
 .list a:hover { background: var(--hover); }
 .list a:hover::before { color: var(--magic); }
 .list a:hover strong { text-decoration: underline; }
+
+/* Skills */
+.skills { padding-top: 80px; }
+.skills details { border-top: 1px solid var(--rule); }
+.skills details:last-child { border-bottom: 1px solid var(--rule); }
+.skills summary { padding-block: 14px; color: var(--strong); font-weight: 700; cursor: pointer; list-style: none; }
+.skills summary::-webkit-details-marker { display: none; }
+.skills summary::before { content: "[+] "; color: var(--quiet); font-weight: 400; }
+.skills [open] summary::before { content: "[-] "; }
+.skills details div { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 32px; padding: 0 0 22px 4ch; }
+
+/* Footer */
+footer { margin-top: 80px; padding-bottom: 32px; color: var(--quiet); font-size: 14px; }
+.ends { display: grid; grid-template-columns: repeat(4, 1fr); margin-bottom: 24px; border-block: 1px solid var(--rule); }
+.ends a { padding: 18px 8px; color: var(--text); text-align: center; text-decoration: none; }
+.ends a:hover { text-decoration: underline; }
+.ends a + a { border-left: 1px solid var(--rule); }
