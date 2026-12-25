@@ -72,3 +72,24 @@ h1 { font-size: clamp(23px, 3vw, 35px); line-height: 1.35; text-wrap: balance; }
 .button:hover { background: var(--hover); }
 .button.main { background: var(--strong); border-color: var(--strong); color: var(--page); }
 .button.main:hover { background: var(--magic); border-color: var(--magic); }
+
+/* Projects */
+.projects { padding-block: 80px; background: var(--panel); }
+h2 { margin-bottom: 28px; font-size: 24px; }
+h2::before { content: "# "; color: var(--magic); font-weight: 400; }
+.card { display: grid; grid-template-columns: 5fr 7fr; align-items: center; gap: 40px; overflow: hidden; margin-bottom: 24px; padding: 40px; border: 1px solid var(--rule); background: var(--page); }
+.card h3 { margin-bottom: 10px; font-size: 24px; }
+.card img { border: 1px solid var(--rule); border-radius: 4px; filter: grayscale(1); transform: translate(56px, 52px) rotate(2deg); transition: filter .25s; }
+.card.flip { grid-template-columns: 7fr 5fr; }
+.card.flip div { order: 1; }
+.card.flip img { transform: translate(-56px, 52px) rotate(-2deg); }
+.card:hover img, .card:focus-within img { filter: none; }
+
+.list { border-top: 1px solid var(--rule); }
+.list a { display: grid; grid-template-columns: 3ch 18ch 1fr 12ch; gap: 0 14px; padding: 16px 12px; border-bottom: 1px solid var(--rule); text-decoration: none; }
+.list a::before { content: "[+]"; color: var(--quiet); }
+.list strong { color: var(--strong); }
+.list small { color: var(--quiet); font-size: inherit; text-align: right; }
+.list a:hover { background: var(--hover); }
+.list a:hover::before { color: var(--magic); }
+.list a:hover strong { text-decoration: underline; }
