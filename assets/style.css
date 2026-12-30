@@ -100,15 +100,6 @@ h2::before { content: "# "; color: var(--magic); font-weight: 400; }
 .card.flip img { transform: translate(-56px, 52px) rotate(-2deg); }
 .card:hover img, .card:focus-within img { filter: none; }
 
-.list { border-top: 1px solid var(--rule); }
-.list a { display: grid; grid-template-columns: 3ch 18ch 1fr 12ch; gap: 0 14px; padding: 16px 12px; border-bottom: 1px solid var(--rule); text-decoration: none; }
-.list a::before { content: "[+]"; color: var(--quiet); }
-.list strong { color: var(--strong); }
-.list small { color: var(--quiet); font-size: inherit; text-align: right; }
-.list a:hover { background: var(--hover); }
-.list a:hover::before { color: var(--magic); }
-.list a:hover strong { text-decoration: underline; }
-
 /* Skills */
 .skills { padding-top: 80px; }
 .skills details { border-top: 1px solid var(--rule); }
@@ -140,8 +131,6 @@ footer { margin-top: 80px; padding-bottom: 32px; color: var(--quiet); font-size:
   .wizard { justify-self: center; font-size: min(5px, 1.08vw); }
   .projects { padding-block: 64px; }
   .skills { padding-top: 64px; }
-  .list a { grid-template-columns: 3ch 1fr; padding-inline: 0; }
-  .list span, .list small { grid-column: 2; text-align: left; }
   .skills details div { grid-template-columns: 1fr; }
   .ends { grid-template-columns: 1fr 1fr; }
   .ends a:nth-child(3) { border-left: 0; }
